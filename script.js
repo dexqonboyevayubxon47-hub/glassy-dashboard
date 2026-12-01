@@ -307,7 +307,7 @@ function dset(on){$$('#donut circle[data-l]').forEach(function(c){var L=+c.datas
 $('#donut').addEventListener('mouseover',function(e){var c=e.target.closest('circle[data-n]');if(c){$('#dvv').textContent=c.dataset.v;$('#dlab').textContent=c.dataset.n;langWalk($('#dlab'))}});
 $('#donut').addEventListener('mouseleave',function(){$('#dvv').textContent='$236.8K';$('#dlab').textContent='revenue';langWalk($('#dlab'))});
 /* activity + secondary views */
-var AV=['assets/avatars/avatar-1.jpg','assets/avatars/avatar-2.jpg','assets/avatars/avatar-3.jpg','assets/avatars/avatar-4.jpg','assets/avatars/avatar-5.jpg','assets/avatars/avatar-6.jpg'];
+var AV=['avatar-1.jpg','avatar-2.jpg','avatar-3.jpg','avatar-4.jpg','avatar-5.jpg','avatar-6.jpg'];
 $$('img[data-av]').forEach(function(i){i.src=AV[+i.dataset.av]});
 function ph(i,sz,alt){return '<span class="av ph"'+(sz?' style="width:'+sz+'px;height:'+sz+'px"':'')+'><img alt="'+(alt||'')+'" src="'+AV[i]+'"></span>'}
 var M=[['Aziza Karimova','Design lead','online',0,82],['Nodira Saidova','Product manager','online',1,64],['Timur Rakhimov','Engineering','busy',2,91],['Sanjar Ismoilov','Backend developer','away',3,47],['Laylo Usmonova','Marketing','online',4,58],['Bekzod Aliyev','Data analyst','offline',5,35]];
