@@ -1642,6 +1642,53 @@ input.f::placeholder{
 .wk .dc.on{
   background-color:rgba(255,255,255,.28);
 }
+.mv{
+  display:grid;
+  grid-template-columns:repeat(7,minmax(0,1fr));
+  gap:6px;
+  min-width:560px;
+  padding:4px;
+}
+.mv .mh{
+  font-size:11px;
+  color:var(--mut);
+  font-weight:600;
+  text-align:center;
+  padding:4px 0 8px;
+}
+.mv .md{
+  min-height:88px;
+  padding:6px;
+  border-radius:14px;
+  background:rgba(255,255,255,.32);
+  border:1px solid rgba(60,28,22,.08);
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  font-size:11px;
+}
+.mv .md.out{
+  opacity:.4;
+}
+.mv .md.today{
+  border-color:rgba(229,72,59,.6);
+  background:rgba(255,255,255,.55);
+}
+.mv .md b{
+  font-size:12px;
+}
+.mv .mev{
+  display:block;
+  border-left:3px solid var(--col);
+  background:rgba(255,255,255,.72);
+  border-radius:8px;
+  padding:2px 6px;
+  font-size:10px;
+  font-weight:600;
+  white-space:nowrap;
+  overflow:hidden;
+  text-overflow:ellipsis;
+}
 .ei{
   position:absolute;
   left:4px;
